@@ -1,0 +1,26 @@
+{
+  "player": {
+    "name": "John Harris",
+    "height_inches": 24,
+    "height_feet": 2,
+    "height_decimal": 2.0,
+    "weight": 100,
+    "position": "RB",
+    "overall_rating": 99,
+    "attributes": {
+      "speed": 99,
+      "strength": 99,
+      "agility": 99,
+      "acceleration": 99,
+      "awareness": 99,
+      "carrying": 99,
+      "catching": 99,
+      "elusiveness": 99,
+      "jumping": 99,
+      "stamina": 99,
+      "route_running": 99,
+      "pass_block": 99,
+      "impact_blocking": 99
+    }
+  }
+}
